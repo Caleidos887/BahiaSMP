@@ -1,0 +1,5 @@
+# Directorio para pruebas locales
+.just-dont/
+
+# Directorio reservado para la rama del servidor
+bahia-server-files/
