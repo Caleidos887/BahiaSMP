@@ -1,0 +1,18 @@
+# Archivos auto-generados del servidor
+.lazyyyyy/
+BODGeneticsPacks/
+crash-reports/
+defaultconfigs/
+libraries/
+logs/
+modernfix/
+moonlight-global-datapacks/
+patchouli_books/
+world/
+
+*.json
+*.log
+eula.txt
+
+# Carpeta para pruebas locales
+.just-ignore/
