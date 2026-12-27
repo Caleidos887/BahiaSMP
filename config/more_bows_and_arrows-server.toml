@@ -1,0 +1,23 @@
+# banned_bows is a list of bows that will do nothing if a player attempts to use them
+# banned_bows = ["amethyst_bow", "obsidian_bow"]
+banned_bows = [
+  "nocturnal_bow",
+  "amethyst_bow",
+  "blaze_bow",
+  "bone_bow",
+  "coal_bow",
+  "copper_bow",
+  "diamond_bow",
+  "emerald_bow",
+  "gold_bow",
+  "iron_bow",
+  "lapis_bow",
+  "moss_bow",
+  "netherite_bow",
+  "obsidian_bow",
+  "paper_bow"
+]
+
+# banned_arrows is a list of arrows that will do nothing if a player attempts to use them
+# banned_arrows = ["amethyst_arrow", "tnt_arrow"]
+banned_arrows = []
