@@ -1,0 +1,656 @@
+
+[earthquake]
+	#Allows earthquakes to open fissures and displace terrain.
+	terrainDamage = true
+	#Allows strong earthquakes to turn tree trunks into falling blocks.
+	fallingTrees = true
+	#Shoves living entities during strong ground motion.
+	mobKnockback = true
+	#Applies loss of balance, mining fatigue, weakness and disorientation based on local magnitude.
+	entityDebuffs = true
+	#Allows severe shaking and overhead debris to directly injure living entities.
+	earthquakeDamage = true
+	#Maximum direct earthquake damage every two seconds, measured in half-hearts.
+	#Range: 0.0 ~ 20.0
+	maxDamagePerPulse = 4.0
+	#Makes blocks broken by fissures drop items. Disable for better performance.
+	blockDrops = false
+	#Hard performance limit per earthquake and tick.
+	#Range: 1 ~ 256
+	maxBlockOperationsPerTick = 28
+	#Seconds between scheduling an earthquake and its impact. Set to 0 for immediate earthquakes.
+	#Range: 0 ~ 300
+	warningSeconds = 60
+	#Maximum distance in blocks at which a placed seismic alarm detects a scheduled epicenter.
+	#Range: 32 ~ 2048
+	seismicAlarmRange = 512
+
+[windstorms]
+	#Allows tornadoes and hurricanes to pull, lift and debuff entities.
+	entityEffects = true
+	#Allows severe wind to strip leaves, uproot trees and lift loose surface blocks.
+	blockDamage = true
+	#Allows extreme wind and debris impacts to directly injure living entities.
+	directDamage = true
+	#Maximum direct wind damage each second, measured in half-hearts.
+	#Range: 0.0 ~ 20.0
+	maxDamagePerSecond = 5.0
+	#Hard performance limit for blocks affected by each windstorm tick.
+	#Range: 1 ~ 192
+	maxBlockOperationsPerTick = 20
+
+[sinkholes]
+	#Allows sinkholes to progressively excavate and permanently collapse terrain.
+	terrainDamage = true
+	#Pulls, slows and drops entities caught in collapsing ground.
+	entityEffects = true
+	#Allows crushing debris and the collapsing cavity to damage entities.
+	directDamage = true
+	#Makes collapsed blocks drop items. Disable to prevent large item piles and improve performance.
+	blockDrops = false
+	#Maximum direct sinkhole damage each second, measured in half-hearts.
+	#Range: 0.0 ~ 20.0
+	maxDamagePerSecond = 6.0
+	#Hard performance limit for blocks collapsed by each sinkhole per tick.
+	#Range: 8 ~ 512
+	maxBlockOperationsPerTick = 128
+
+[landslides]
+	#Turns natural slope blocks into physical moving debris that permanently settles downhill.
+	terrainDamage = true
+	#Pushes and slows players, animals and mobs caught in the debris flow.
+	entityEffects = true
+	#Allows the moving mass and falling debris to injure living entities.
+	directDamage = true
+	#Maximum direct landslide damage each second, measured in half-hearts.
+	#Range: 0.0 ~ 20.0
+	maxDamagePerSecond = 7.0
+	#Hard limit for physical terrain blocks released by each landslide per tick.
+	#Range: 1 ~ 64
+	maxPhysicalBlocksPerTick = 12
+
+[floods]
+	#Allows torrential rain to place permanent water sources in low terrain.
+	waterPlacement = true
+	#Allows flood currents to push and slow players, animals and mobs.
+	entityEffects = true
+	#Hard limit for new water sources placed by each flood per tick.
+	#Range: 1 ~ 96
+	maxWaterPlacementsPerTick = 24
+
+[tsunamis]
+	#Allows tsunami fronts to place permanent water sources as they enter the coast.
+	waterPlacement = true
+	#Allows tsunami currents to drag, lift and slow players, mobs and boats.
+	entityEffects = true
+	#Allows violent tsunami currents to directly damage living entities.
+	directDamage = true
+	#Allows powerful tsunami fronts to break fragile wooden and glass coastal structures.
+	coastDamage = true
+	#Makes blocks destroyed by tsunami fronts drop items. Disable for performance.
+	blockDrops = false
+	#Maximum direct tsunami damage each second, measured in half-hearts.
+	#Range: 0.0 ~ 20.0
+	maxDamagePerSecond = 8.0
+	#Hard limit for water sources placed by each tsunami per tick.
+	#Range: 4 ~ 192
+	maxWaterPlacementsPerTick = 64
+	#Hard limit for fragile coastal blocks destroyed by each tsunami per tick.
+	#Range: 1 ~ 64
+	maxCoastDamagePerTick = 10
+
+[underseaEarthquakes]
+	#Allows submarine earthquakes to open permanent water-filled fissures in natural seabeds.
+	terrainDamage = true
+	#Turns sand and gravel above submarine faults into physical falling blocks.
+	looseSediment = true
+	#Shakes, slows and disorients submerged entities around a submarine fault.
+	entityEffects = true
+	#Allows violent underwater ground motion to directly damage submerged entities.
+	directDamage = true
+	#Makes seabed blocks removed by faults drop items. Disable for performance.
+	blockDrops = false
+	#Allows a submarine earthquake to generate a delayed tsunami according to its level.
+	canTriggerTsunami = true
+	#Maximum direct undersea-earthquake damage every two seconds, measured in half-hearts.
+	#Range: 0.0 ~ 20.0
+	maxDamagePerPulse = 4.0
+	#Hard limit for seabed blocks fractured by each undersea earthquake per tick.
+	#Range: 2 ~ 128
+	maxBlockOperationsPerTick = 24
+
+[submarineEruptions]
+	#Allows submarine eruptions to replace natural seabed blocks with magma, basalt and obsidian.
+	terrainDamage = true
+	#Allows volcanic material to accumulate permanently into a new island.
+	islandFormation = true
+	#Applies boiling-water movement, weakness and disorientation to nearby entities.
+	entityEffects = true
+	#Allows superheated water and volcanic vents to directly damage living entities.
+	thermalDamage = true
+	#Maximum thermal eruption damage each second, measured in half-hearts.
+	#Range: 0.0 ~ 20.0
+	maxDamagePerSecond = 6.0
+	#Hard limit for magma fissures and island blocks created by each eruption per tick.
+	#Range: 4 ~ 160
+	maxBlockOperationsPerTick = 28
+
+[ripCurrents]
+	#Allows rip currents to pull swimmers and boats toward deep water. Never changes blocks.
+	entityEffects = true
+	#Allows frequent low-catastrophe rip current events while players use ocean water.
+	naturalEvents = true
+	#Minimum accumulated ocean exposure before a natural rip current may form.
+	#Range: 1 ~ 60
+	minimumIntervalMinutes = 4
+	#Maximum accumulated ocean exposure before a natural rip current forms.
+	#Range: 1 ~ 120
+	maximumIntervalMinutes = 8
+
+[iceFractures]
+	#Allows frozen-ocean fractures to permanently replace ice seams with water.
+	terrainDamage = true
+	#Detaches some fracture edges as physical falling ice blocks.
+	physicalIce = true
+	#Shakes entities on ice and slows players, animals and mobs that fall into freezing water.
+	entityEffects = true
+	#Hard limit for ice blocks opened by each frozen-ocean fracture per tick.
+	#Range: 2 ~ 128
+	maxBlockOperationsPerTick = 24
+	#Hard limit for physical ice blocks detached by each fracture per tick.
+	#Range: 0 ~ 16
+	maxPhysicalBlocksPerTick = 3
+
+[stormSurges]
+	#Allows storm surges to place temporary tracked water above normal sea level.
+	temporaryWater = true
+	#Allows hurricane wind and coastal current to push and debuff entities and boats.
+	entityEffects = true
+	#Allows severe surge fronts to break fragile coastal blocks.
+	coastDamage = true
+	#Makes coastal blocks destroyed by a storm surge drop items.
+	blockDrops = false
+	#Hard limit for temporary water blocks placed or removed by each storm surge per tick.
+	#Range: 4 ~ 160
+	maxWaterOperationsPerTick = 40
+	#Hard limit for fragile coastal blocks destroyed by each storm surge damage pass.
+	#Range: 0 ~ 48
+	maxCoastDamagePerTick = 8
+
+[caveCollapses]
+	#Turns natural cave ceilings into physical falling blocks that permanently obstruct tunnels.
+	terrainDamage = true
+	#Allows severe cave collapses to destroy nearby wooden mine supports.
+	supportDamage = true
+	#Slows, disorients and traps players, animals and mobs inside a collapse zone.
+	entityEffects = true
+	#Allows burial and crushing rock to directly damage living entities.
+	directDamage = true
+	#Allows collapsed rock and destroyed supports to drop items. Disable for performance.
+	blockDrops = false
+	#Maximum direct burial damage each second, measured in half-hearts.
+	#Range: 0.0 ~ 20.0
+	maxDamagePerSecond = 7.0
+	#Hard limit for new physical ceiling blocks released by each collapse per tick.
+	#Range: 1 ~ 48
+	maxPhysicalBlocksPerTick = 10
+	#Maximum simultaneous falling blocks near each cave collapse.
+	#Range: 24 ~ 512
+	maxActivePhysicalBlocks = 180
+
+[gasExplosions]
+	#Allows ignited cave gas to destroy gallery walls, supports and nearby structures.
+	terrainDamage = true
+	#Allows gas blasts to leave fire behind when terrain damage is enabled.
+	causesFire = true
+	#Applies nausea, weakness and mining fatigue while entities breathe concentrated gas.
+	entityEffects = true
+	#Allows highly concentrated gas to damage entities through oxygen deprivation.
+	asphyxiationDamage = true
+	#Maximum asphyxiation damage every two seconds, measured in half-hearts.
+	#Range: 0.0 ~ 20.0
+	maxAsphyxiationDamagePerPulse = 4.0
+	#Hard limit for connected cave-air cells explored by each gas event per tick.
+	#Range: 16 ~ 512
+	maxGasCellsPerTick = 128
+	#Absolute maximum connected cave-air cells occupied by one gas event.
+	#Range: 256 ~ 12000
+	maxGasCells = 5200
+	#Maximum gas cells checked for torches, fire, lava or other ignition sources per scan.
+	#Range: 16 ~ 1024
+	maxIgnitionChecksPerTick = 160
+	#Maximum staged explosion centers allowed along one gas-filled gallery.
+	#Range: 1 ~ 32
+	maxBlastCenters = 15
+	#Maximum gas explosions executed in one server tick to prevent a single-tick spike.
+	#Range: 1 ~ 4
+	maxExplosionsPerTick = 1
+
+[rockBursts]
+	#Allows deep stone and deepslate walls to eject real physical blocks.
+	terrainDamage = true
+	#Allows fast rock fragments to break fragile construction blocks on impact.
+	structureDamage = true
+	#Allows rock fragments and pressure waves to damage and debuff living entities.
+	entityEffects = true
+	#Makes ejected rock and broken structures drop items. Disable for performance.
+	blockDrops = false
+	#Maximum direct damage from one lateral rock-fragment impact, measured in half-hearts.
+	#Range: 0.0 ~ 24.0
+	maxImpactDamage = 7.0
+	#Hard limit for physical wall fragments released by each rock burst per tick.
+	#Range: 1 ~ 32
+	maxFragmentsPerTick = 8
+	#Maximum simultaneous tracked rock fragments near each event.
+	#Range: 16 ~ 384
+	maxActiveFragments = 120
+	#Maximum fragile structure blocks broken by rock fragments per tick.
+	#Range: 0 ~ 32
+	maxStructureBreaksPerTick = 6
+
+[giantChamberCollapses]
+	#Allows verified giant caverns to lose ceiling plates, ledges and floor rock as physical blocks.
+	terrainDamage = true
+	#Detaches naturally generated pointed dripstone from unstable chamber ceilings.
+	fallingStalactites = true
+	#Allows the chamber floor to open only where a real lower cave is detected beneath it.
+	openTowardLowerCaves = true
+	#Slows, darkens and destabilizes living entities inside a collapsing chamber.
+	entityEffects = true
+	#Allows buried entities to take crushing damage in addition to falling-block impacts.
+	directDamage = true
+	#Makes collapsed chamber rock drop items. Disable to avoid very large item piles.
+	blockDrops = false
+	#Maximum burial damage each second, measured in half-hearts.
+	#Range: 0.0 ~ 24.0
+	maxDamagePerSecond = 9.0
+	#Hard limit for new physical chamber blocks released per event and tick.
+	#Range: 1 ~ 64
+	maxPhysicalBlocksPerTick = 14
+	#Maximum simultaneous falling blocks near each giant chamber collapse.
+	#Range: 32 ~ 640
+	maxActivePhysicalBlocks = 260
+
+[stalactiteRains]
+	#Detaches only real downward pointed dripstone from cave ceilings as physical projectiles.
+	terrainDamage = true
+	#Allows falling stalactites to damage entities they strike.
+	projectileDamage = true
+	#Applies panic movement penalties, darkness and weakness inside severe barrages.
+	entityEffects = true
+	#Allows a stalactite barrage to destabilize the ceiling and start a larger cave collapse.
+	canTriggerCaveCollapse = true
+	#Makes fallen stalactites drop items if they cannot settle as blocks.
+	blockDrops = false
+	#Maximum damage from one falling stalactite impact, measured in half-hearts.
+	#Range: 0.0 ~ 40.0
+	maxProjectileDamage = 18.0
+	#Hard limit for newly detached pointed dripstone blocks per event and tick.
+	#Range: 1 ~ 40
+	maxProjectilesPerTick = 10
+	#Maximum simultaneous falling blocks near each stalactite rain.
+	#Range: 16 ~ 480
+	maxActiveProjectiles = 180
+
+[undergroundRiverRises]
+	#Allows underground rivers and lakes to flood connected cave passages temporarily.
+	waterPlacement = true
+	#Lets the underground current drag players, creatures, boats and loose items.
+	entityEffects = true
+	#Makes torches extinguished by the flood drop as items instead of disappearing.
+	extinguishedTorchesDropItems = true
+	#Hard limit for temporary underground water placed or removed per event and tick.
+	#Range: 2 ~ 128
+	maxWaterOperationsPerTick = 28
+	#Absolute connected-cell limit for one underground river rise.
+	#Range: 256 ~ 12000
+	maxConnectedFloodCells = 6000
+
+[highAltitudeThunderstorms]
+	#Minimum exposed Y level at which a high-altitude electrical storm can form or target entities.
+	#Range: 80 ~ 300
+	minimumAltitudeY = 120
+	#Allows controlled electrical arcs from visual lightning to damage nearby entities.
+	directDamage = true
+	#Allows unredirected lightning to ignite a small number of exposed blocks.
+	lightningFires = true
+	#Extra electrical damage per iron, chainmail, gold or netherite armor piece.
+	#Range: 0.0 ~ 0.5
+	metalDamageMultiplierPerPiece = 0.125
+	#Maximum controlled fire blocks created by one high-altitude lightning strike.
+	#Range: 0 ~ 12
+	maxFiresPerStrike = 3
+
+[severeTurbulence]
+	#Minimum exposed Y level at which severe turbulence can form or affect flight.
+	#Range: 72 ~ 300
+	minimumAltitudeY = 112
+	#Allows the turbulence field to modify real airborne and elytra velocity.
+	entityEffects = true
+	#Maximum downward velocity imposed by any turbulence or downburst, in blocks per tick.
+	#Range: 0.35 ~ 3.0
+	maximumDescentSpeed = 1.65
+	#Maximum horizontal speed retained after turbulence modifies an entity, preventing runaway launches.
+	#Range: 0.8 ~ 6.0
+	maximumHorizontalSpeed = 3.25
+
+[meteorStorms]
+	#Minimum exposed Y level at which the extremely rare meteor storm may form naturally.
+	#Range: 112 ~ 300
+	minimumAltitudeY = 168
+	#Chance per thousand that a natural high-altitude event becomes a meteor storm. Default 3 = 0.3%.
+	#Range: 0 ~ 1000
+	naturalChancePerThousand = 3
+	#Allows controlled non-terrain explosions to damage and knock back entities at meteor impacts.
+	impactDamage = true
+	#Allows meteor impacts to excavate permanent bowl-shaped craters using the queued block budget.
+	terrainDamage = true
+	#Makes excavated crater blocks drop items. Disabled by default to avoid thousands of loose entities.
+	craterBlockDrops = false
+	#Allows a few controlled fire blocks to appear outside each crater rim.
+	causesFire = true
+	#Maximum controlled fire blocks placed by one meteor impact.
+	#Range: 0 ~ 16
+	maxFiresPerImpact = 4
+	#Hard per-event limit for crater block removals each tick.
+	#Range: 4 ~ 512
+	maxBlockOperationsPerTick = 96
+	#Absolute terrain-removal limit for one meteor storm, regardless of severity.
+	#Range: 256 ~ 60000
+	maxCraterBlocksPerEvent = 18000
+
+[volcanicAshClouds]
+	#Minimum rugged surface height treated as a possible volcanic mountain when no lava is nearby.
+	#Range: 80 ~ 260
+	mountainMinimumY = 118
+	#Chance that a natural event near real lava or a rugged high mountain becomes a volcanic ash cloud.
+	#Range: 0 ~ 100
+	naturalChancePercent = 18
+	#Allows dense ash to apply darkness, weakness, mining fatigue and nausea to exposed entities.
+	entityEffects = true
+	#Allows prolonged open-sky ash exposure to deal controlled suffocation damage.
+	suffocationDamage = true
+	#Maximum ash suffocation damage every two seconds, measured in half-hearts.
+	#Range: 0.0 ~ 12.0
+	maxDamagePerPulse = 2.5
+	#Allows ash to reduce horizontal flight speed and impose a capped descent outside creative mode.
+	flightEffects = true
+	#Allows severe ash clouds to foul and slowly damage an actively flying elytra.
+	elytraDurabilityDamage = true
+	#Maximum downward velocity imposed by volcanic ash, in blocks per tick.
+	#Range: 0.25 ~ 3.0
+	maximumDescentSpeed = 1.2
+	#Allows permanent gray ash layers to accumulate on loaded terrain and structures.
+	ashDeposition = true
+	#Hard per-event limit for new ash-layer placements or layer increases each tick.
+	#Range: 2 ~ 256
+	maxBlockOperationsPerTick = 36
+	#Absolute placement/increase limit for one ash-cloud event.
+	#Range: 128 ~ 30000
+	maxDepositedLayersPerEvent = 7000
+
+[magmaticRuptures]
+	#Allows Nether magmatic ruptures to replace natural ground with permanent magma fissures.
+	terrainDamage = true
+	#Allows category 4-5 ruptures to create temporary lava sources along fissures.
+	temporaryLavaRivers = true
+	#Allows geysers and hot ground to launch, ignite, slow and damage nearby entities.
+	entityEffects = true
+	#Allows geysers to launch physical magma and blackstone blocks.
+	burningBlockProjectiles = true
+	#Maximum thermal or geyser damage per pulse, measured in half-hearts.
+	#Range: 0.0 ~ 20.0
+	maxDamagePerPulse = 6.0
+	#Hard per-event limit for magma fissure and vent block changes each tick.
+	#Range: 2 ~ 192
+	maxBlockOperationsPerTick = 30
+	#Maximum temporary lava source blocks created by one category 4-5 rupture.
+	#Range: 0 ~ 128
+	maxTemporaryLavaSources = 28
+	#Maximum physical burning blocks present around one rupture at a time.
+	#Range: 0 ~ 160
+	maxActiveProjectiles = 36
+	#Allows category 4-5 magmatic ruptures to trigger a delayed lava surge.
+	canTriggerLavaSurge = true
+
+[lavaSurges]
+	#Allows lava surges to create a moving band of temporary real lava sources.
+	temporaryLavaPlacement = true
+	#Allows the moving lava front to leave permanent magma scars on natural Nether ground.
+	magmaScars = true
+	#Allows the front to drag, slow and weaken living entities.
+	entityEffects = true
+	#Allows contact with the moving front to ignite and directly damage entities.
+	directDamage = true
+	#Allows lava surges to ignite fires and destroy fragile or flammable structure blocks.
+	structureDamage = true
+	#Makes structure blocks destroyed by lava surges drop items. Disable for performance.
+	blockDrops = false
+	#Maximum direct lava-front damage each second, measured in half-hearts.
+	#Range: 0.0 ~ 24.0
+	maxDamagePerSecond = 7.0
+	#Hard per-event limit for temporary lava placement and magma scars each tick.
+	#Range: 2 ~ 256
+	maxBlockOperationsPerTick = 42
+	#Maximum tracked temporary lava sources in one moving front at a time.
+	#Range: 0 ~ 1200
+	maxActiveSources = 320
+	#Hard per-event limit for structure blocks or fires changed by the front each tick.
+	#Range: 0 ~ 64
+	maxStructureDamagePerTick = 8
+
+[netherRoofCollapses]
+	#Detaches real Nether ceiling blocks and turns them into physical falling debris.
+	terrainDamage = true
+	#Drops small physical gravel warnings before the main roof failure.
+	warningGravel = true
+	#Allows Nether fortress ceiling blocks to detach during collapses.
+	fortressDamage = true
+	#Creates physical downward stalactite projectiles during the main collapse.
+	physicalStalactites = true
+	#Allows falling stalactites to damage entities they strike.
+	stalactiteDamage = true
+	#Allows roof failures to expose temporary lava sources that pour from above.
+	temporaryLavaPockets = true
+	#Slows, darkens and destabilizes living entities inside the collapse zone.
+	entityEffects = true
+	#Allows burial, crushing and exposed lava pockets to directly damage entities.
+	directDamage = true
+	#Makes fallen roof blocks and stalactites drop items if they cannot settle.
+	blockDrops = false
+	#Maximum burial or lava-pocket damage each second, measured in half-hearts.
+	#Range: 0.0 ~ 24.0
+	maxDamagePerSecond = 8.0
+	#Maximum damage from a physical stalactite impact, measured in half-hearts.
+	#Range: 0.0 ~ 40.0
+	maxStalactiteDamage = 20.0
+	#Hard per-event limit for newly detached physical roof blocks each tick.
+	#Range: 1 ~ 56
+	maxPhysicalBlocksPerTick = 12
+	#Maximum simultaneous falling blocks and stalactites near one collapse.
+	#Range: 24 ~ 560
+	maxActivePhysicalBlocks = 210
+
+[soulStorms]
+	#Allows spectral wind currents to drag entities through Soul Sand Valleys.
+	draggingCurrents = true
+	#Applies darkness, slowness and weakness to entities caught in the storm.
+	entityEffects = true
+	#Allows category 4-5 storms to accumulate freezing ticks on exposed entities.
+	soulFreezing = true
+	#Allows category 4-5 storms to summon temporary hostile spectral apparitions.
+	temporaryApparitions = true
+	#Allows fully frozen entities to take direct soul-freeze damage.
+	freezeDamage = true
+	#Maximum soul-freeze damage every two seconds, measured in half-hearts.
+	#Range: 0.0 ~ 20.0
+	maxFreezeDamagePerPulse = 5.0
+	#Hard maximum of simultaneously active temporary Vex apparitions per storm.
+	#Range: 0 ~ 16
+	maxActiveApparitions = 6
+
+[magmaGeysers]
+	#Allows magma bursts to launch, ignite, slow and weaken nearby entities.
+	entityEffects = true
+	#Allows direct contact with a magma burst to deal immediate lava damage.
+	directDamage = true
+	#Allows geysers to eject physical magma and blackstone blocks.
+	burningBlockProjectiles = true
+	#Allows category 3-5 geysers to open a few short-lived real lava sources.
+	temporaryLava = true
+	#Maximum direct damage from one geyser burst, measured in half-hearts.
+	#Range: 0.0 ~ 20.0
+	maxDamagePerBurst = 6.0
+	#Maximum physical magma or blackstone blocks active near one geyser event.
+	#Range: 0 ~ 96
+	maxActiveProjectiles = 24
+	#Maximum tracked temporary lava sources created by one geyser event.
+	#Range: 0 ~ 24
+	maxTemporaryLavaSources = 5
+
+[voidStorms]
+	#Allows End void storms to alter gravity, push entities outward and destabilize elytra flight.
+	entityEffects = true
+	#Maximum horizontal entity speed caused or preserved by a void storm.
+	#Range: 0.2 ~ 4.0
+	maxHorizontalSpeed = 1.75
+	#Maximum upward speed during light or reversed gravity pulses.
+	#Range: 0.1 ~ 2.0
+	maxAscentSpeed = 0.65
+	#Maximum downward speed during heavy gravity pulses.
+	#Range: 0.1 ~ 2.0
+	maxDescentSpeed = 0.72
+
+[islandFractures]
+	#Allows End island fractures to detach terrain into physical falling blocks.
+	terrainDamage = true
+	#Allows fault lines to cut exposed player-built or End City bridges over the void.
+	bridgeDamage = true
+	#Shoves and slows entities standing on terrain while the island separates.
+	entityEffects = true
+	#Allows detached physical blocks to drop items if they cannot settle.
+	blockDrops = false
+	#Hard per-event limit for blocks converted to physical debris each tick.
+	#Range: 1 ~ 64
+	maxPhysicalBlocksPerTick = 16
+	#Maximum simultaneous falling terrain blocks near one island fracture.
+	#Range: 24 ~ 640
+	maxActivePhysicalBlocks = 240
+
+[gravityAnomalies]
+	#Allows gravity anomalies to lift and orbit players and creatures.
+	entityEffects = true
+	#Allows gravity anomalies to detach safe solid blocks into physical orbiting debris.
+	physicalOrbitingBlocks = true
+	#Hard maximum of simultaneous physical blocks orbiting one anomaly.
+	#Range: 0 ~ 180
+	maxOrbitingBlocks = 80
+	#Maximum horizontal speed while living entities orbit the anomaly.
+	#Range: 0.2 ~ 2.5
+	maxEntityOrbitSpeed = 0.95
+	#Maximum upward speed while entities are held in orbit.
+	#Range: 0.1 ~ 1.2
+	maxEntityAscentSpeed = 0.48
+	#Maximum horizontal launch speed after a category 4-5 collapse.
+	#Range: 0.3 ~ 3.0
+	maxCollapseLaunchSpeed = 1.55
+
+[endMeteorStorms]
+	#Allows violet End meteor impacts to damage and knock back nearby entities.
+	impactDamage = true
+	#Allows End meteors to excavate permanent, budgeted craters in loaded island terrain.
+	terrainDamage = true
+	#Launches real End-stone falling blocks away from meteor impacts.
+	physicalEndStoneDebris = true
+	#Allows category 4-5 impacts to leave rare amethyst and budding-amethyst scars.
+	rareCrystalScars = true
+	#Hard per-event limit for End crater block removals each tick.
+	#Range: 4 ~ 384
+	maxBlockOperationsPerTick = 72
+	#Absolute terrain-removal limit for one End meteor storm.
+	#Range: 256 ~ 60000
+	maxCraterBlocksPerEvent = 16000
+	#Maximum simultaneous physical End-stone blocks launched by one storm.
+	#Range: 0 ~ 180
+	maxPhysicalDebris = 64
+
+[obsidianPillarCollapses]
+	#Allows post-dragon pillar collapses to detach real obsidian blocks.
+	physicalTerrainDamage = true
+	#Maximum obsidian blocks converted to physical debris each tick per event.
+	#Range: 1 ~ 48
+	maxBlocksPerTick = 9
+	#Maximum simultaneous physical obsidian blocks from one collapse.
+	#Range: 12 ~ 360
+	maxActivePhysicalBlocks = 140
+	#Absolute detached-obsidian limit for one pillar-collapse event.
+	#Range: 40 ~ 2400
+	maxDetachedBlocksPerEvent = 850
+
+[dimensionalFaults]
+	#Allows loaded entities to teleport safely between connected End rifts.
+	entityTeleports = true
+	#Allows safe terrain blocks to exchange places with loaded floating air positions.
+	blockSwaps = true
+	#Allows dimensional rifts to eject temporary endermites.
+	spawnEndermites = true
+	#Maximum entities teleported by one fault pulse.
+	#Range: 1 ~ 24
+	maxTeleportsPerPulse = 6
+	#Absolute number of source and destination blocks changed by one fault event.
+	#Range: 0 ~ 1600
+	maxSwappedBlocksPerEvent = 420
+	#Hard maximum of temporary endermites alive around one fault.
+	#Range: 0 ~ 48
+	maxEndermites = 18
+
+[chorusStorms]
+	#Allows chorus storms to accelerate flowers and create controlled new sprouts.
+	violentPlantGrowth = true
+	#Allows affected survival players to teleport involuntarily to safe loaded terrain.
+	involuntaryPlayerTeleports = true
+	#Absolute approximate chorus-block growth limit for one storm.
+	#Range: 0 ~ 1800
+	maxGrownBlocksPerEvent = 520
+	#Maximum players teleported by one chorus pulse.
+	#Range: 1 ~ 12
+	maxPlayerTeleportsPerPulse = 3
+
+[endEclipses]
+	#Makes loaded Endermen actively hunt survival players during an End eclipse.
+	aggressiveEndermen = true
+	#Allows totality pulses to switch off loaded blocks that expose a lit state.
+	blackoutPulses = true
+	#Maximum Endermen retargeted by one eclipse aggression update.
+	#Range: 1 ~ 96
+	maxEnragedEndermen = 28
+	#Maximum extinguishable light blocks switched off by one totality pulse.
+	#Range: 0 ~ 128
+	maxLightsPerPulse = 28
+
+[naturalEvents]
+	#Allows dimension-appropriate disasters to form naturally around active players.
+	enabled = true
+	#Minimum wait after players enter a freshly loaded world before the first natural event.
+	#Range: 1 ~ 120
+	firstEventMinimumMinutes = 120
+	#Maximum wait before the first natural event.
+	#Range: 1 ~ 180
+	firstEventMaximumMinutes = 180
+	#Minimum quiet period between naturally generated disasters.
+	#Range: 2 ~ 240
+	minimumIntervalMinutes = 240
+	#Maximum quiet period between naturally generated disasters.
+	#Range: 2 ~ 360
+	maximumIntervalMinutes = 360
+	#Advance warning before a naturally generated disaster begins.
+	#Range: 5 ~ 180
+	warningSeconds = 180
+
+[lifecycle]
+	#Stops active and scheduled disasters when no player remains near their affected area.
+	stopWhenUnobserved = true
+	#Extra blocks beyond a disaster radius in which a player keeps it active.
+	#Range: 0 ~ 256
+	playerActivityMargin = 96
+

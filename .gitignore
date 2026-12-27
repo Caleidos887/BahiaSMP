@@ -1,3 +1,27 @@
+# Archivos auto-generados del cliente
+armourers_workshop/
+BODGeneticsPacks/
+coremods/
+crash-reports/
+CustomSkinLoader/
+data/
+data_driven/
+fancymenu_data/
+logs/
+patchouli_books/
+saves/
+screenshots/
+server-resource-packs/
+shaderpacks/
+texturepacks/
+xaero/
+
+*.log
+servers.*
+options.txt
+patchouli_data.json
+*cache.json
+
 # Directorio para pruebas locales
 .just-dont/
 
